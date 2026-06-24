@@ -5,6 +5,17 @@ import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { Badge } from "@/components/ui/badge";
 import { Plane, MapPin, CheckCircle2, Clock, TrendingUp, ArrowRight } from "lucide-react";
 
+
+/*
+this page is not nessesary
+
+
+
+
+
+*/
+
+
 export const Route = createFileRoute("/dashboard")({
   component: Index,
   head: () => ({

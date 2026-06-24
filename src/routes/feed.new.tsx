@@ -24,7 +24,7 @@ function NewPost() {
   const dispatch = useAppDispatch();
   const user = useCurrentUser();
   const [text, setText] = useState("");
-  const [location, setLocation] = useState("");
+  const [location, setLocation] = useState(""); // pertimbangkan untuk store long-lat
   const [tags, setTags] = useState("");
   const [photos, setPhotos] = useState<Photo[]>([]);
 

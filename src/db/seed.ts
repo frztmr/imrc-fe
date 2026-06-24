@@ -72,7 +72,7 @@ export const seedTrips: Trip[] = [
     postVisitPhotos: [
       { id: "pv1", url: "https://images.unsplash.com/photo-1526318472351-c75fcf070305?w=900",
         caption: "Team debrief at hotel — day 3" },
-    ],
+    ], // bagaimana kalau foto sebaiknya disimpan di local dulu?
     report: { followUpSent: false, forecastVolume: 25000, adjustments: "Reduce salt by 10%, add Thai label" },
   },
   {

@@ -9,6 +9,14 @@ interface AuthState {
 }
 const initialState: AuthState = { accounts: [], invitations: [], currentUserId: null, hydrated: false };
 
+/*
+ini danger zone
+jangan ada proses auth di frontend
+jangan ada proses id generation di frontend
+nanoid() sebaiknya jangan dipakai di sini. 
+ini hanya untuk di development
+
+*/
 const slice = createSlice({
   name: "auth",
   initialState,

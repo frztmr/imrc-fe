@@ -25,11 +25,11 @@ function NewTrip() {
   const user = useCurrentUser();
   const [form, setForm] = useState({
     title: "",
-    country: "",
-    cities: [] as string[],
-    assignee: user.name,
-    startDate: "",
-    endDate: "",
+    country: "", // ini nanti jadi country ID, di sqlite lokal ada data country, city, walaupun statis, tapi better disimpan di database
+    cities: [] as string[], // lebih dari satu, bisa visit multiple city
+    assignee: user.name,  // ambil dari redux
+    startDate: "", // date time, string
+    endDate: "", // date time, string
   });
   const [pendingCity, setPendingCity] = useState("");
 
