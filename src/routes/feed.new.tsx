@@ -19,6 +19,13 @@ export const Route = createFileRoute("/feed/new")({
   head: () => ({ meta: [{ title: "New Post — IMRC Feed" }] }),
 });
 
+/*
+
+harusnya bisa upload yang lain bukan cuma foto. bisa MOM
+
+
+*/
+
 function NewPost() {
   const navigate = useNavigate();
   const dispatch = useAppDispatch();
@@ -59,7 +66,7 @@ function NewPost() {
             <form onSubmit={submit} className="space-y-4">
               <div className="space-y-1.5">
                 <Label htmlFor="text">What's on your mind?</Label>
-                <Textarea
+                <Textarea // form untuk isi notes
                   id="text"
                   rows={5}
                   value={text}

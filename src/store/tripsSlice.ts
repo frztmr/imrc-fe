@@ -11,6 +11,18 @@ const initialState: TripsState = { trips: seedTrips, hydrated: false };
 
 const find = (s: TripsState, id: string) => s.trips.find((t) => t.id === id);
 
+
+/*
+WARNING: DANGER ZONE
+Jangan ada proses encrypt di frontend
+jangan ada proses ID generattion di frontend
+ID organik jangan pakai nanoid
+
+
+
+
+*/
+
 const slice = createSlice({
   name: "trips",
   initialState,
